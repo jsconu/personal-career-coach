@@ -83,7 +83,7 @@ Run autonomously with the saved setup. Use the scheduled Friday and user's time 
 ```text
 MIT License
 
-Copyright (c) 2026 Justin Scoville
+Copyright (c) 2026 Ondatrace LLC
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
