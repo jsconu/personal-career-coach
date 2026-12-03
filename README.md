@@ -1,6 +1,8 @@
 # Personal Career Coach
 
-Every Friday, your coaching agent reads the email, chat, and meeting transcripts you’ve approved and updates the same private dashboard. You can follow the evidence behind each rating and see what changed from the previous week. Pick a role or let the coach infer one, agree on what good performance looks like, and get one concrete thing to practice next week.
+**An open-source AI skill for evidence-based professional development and recurring coaching.**
+
+Once you configure a supported recurring schedule, your coaching agent reads the email, chat, and meeting transcripts you’ve approved and updates the same private dashboard. You can follow the evidence behind each rating and see what changed from the previous week. Pick a role or let the coach infer one, agree on what good performance looks like, and get one concrete thing to practice next week.
 
 **[Download the skill ZIP](https://github.com/jsconu/personal-career-coach/releases/latest/download/personal-career-coach.zip)** · **[Read or copy the full skill](personal-career-coach/SKILL.md)**
 
@@ -31,6 +33,8 @@ Automatic updates require a scheduler with access to your selected connectors an
 For a quick trial with one meeting, paste a transcript you can share, identify your speaker label, and ask: **“Find one moment where I made the next step clear and one where I left someone guessing. What could I say differently?”**
 
 ## What a review looks like
+
+A dashboard brings together progress over time, supporting evidence and one practical action for the next week. The table below is an illustrative dashboard, not an actual employee assessment.
 
 **Fictional example · Customer success manager · May 4–10.** Goal: leave customer conversations with clearer next steps. Sources reviewed: customer call transcript, internal chat, and follow-up email. The person skipped video coaching.
 
