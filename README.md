@@ -1,5 +1,7 @@
 # Personal Career Coach
 
+[![skills.sh](https://skills.sh/b/jsconu/personal-career-coach)](https://skills.sh/jsconu/personal-career-coach)
+
 **An open-source AI skill for evidence-based professional development and recurring coaching.**
 
 Once you configure a supported recurring schedule, your coaching agent reads the email, chat, and meeting transcripts you’ve approved and updates the same private dashboard. You can follow the evidence behind each rating and see what changed from the previous week. Pick a role or let the coach infer one, agree on what good performance looks like, and get one concrete thing to practice next week.
@@ -9,6 +11,15 @@ Once you configure a supported recurring schedule, your coaching agent reads the
 Created by [Ondatrace](https://ondatrace.com). Released under the [MIT License](LICENSE).
 
 ## Use it with your AI assistant
+
+**Skills CLI (Claude Code, Codex, Cursor and other supported agents):** With Node.js installed, preview or install the skill:
+
+```bash
+npx skills@latest add jsconu/personal-career-coach --list
+npx skills@latest add jsconu/personal-career-coach --skill personal-career-coach
+```
+
+[Skills.sh catalog](https://skills.sh/jsconu/personal-career-coach) (available after indexing). Connectors, private storage and scheduling still depend on your chosen assistant.
 
 **Claude:** Upload the [skill ZIP](https://github.com/jsconu/personal-career-coach/releases/latest/download/personal-career-coach.zip) in the Skills area and enable it. [Claude’s upload instructions](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
 
