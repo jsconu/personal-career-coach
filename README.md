@@ -1,6 +1,6 @@
 # Personal Career Coach
 
-[![skills.sh](https://skills.sh/b/jsconu/personal-career-coach)](https://skills.sh/jsconu/personal-career-coach)
+[![Skills CLI — Install](https://img.shields.io/badge/Skills_CLI-Install-0d9488)](#use-it-with-your-ai-assistant)
 
 **An open-source AI skill for evidence-based professional development and recurring coaching.**
 
