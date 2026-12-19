@@ -1,7 +1,5 @@
 # Personal Career Coach
 
-[![Skills CLI — Install](https://img.shields.io/badge/Skills_CLI-Install-0d9488)](#use-it-with-your-ai-assistant)
-
 **An open-source AI skill for evidence-based professional development and recurring coaching.**
 
 Once you configure a supported recurring schedule, your coaching agent reads the email, chat, and meeting transcripts you’ve approved and updates the same private dashboard. You can follow the evidence behind each rating and see what changed from the previous week. Pick a role or let the coach infer one, agree on what good performance looks like, and get one concrete thing to practice next week.
@@ -11,15 +9,6 @@ Once you configure a supported recurring schedule, your coaching agent reads the
 Created by [Ondatrace](https://ondatrace.com). Released under the [MIT License](LICENSE).
 
 ## Use it with your AI assistant
-
-**Skills CLI (Claude Code, Codex, Cursor and other supported agents):** With Node.js installed, preview or install the skill:
-
-```bash
-npx skills@latest add jsconu/personal-career-coach --list
-npx skills@latest add jsconu/personal-career-coach --skill personal-career-coach
-```
-
-[Skills.sh catalog](https://skills.sh/jsconu/personal-career-coach) (available after indexing). Connectors, private storage and scheduling still depend on your chosen assistant.
 
 **Claude:** Upload the [skill ZIP](https://github.com/jsconu/personal-career-coach/releases/latest/download/personal-career-coach.zip) in the Skills area and enable it. [Claude’s upload instructions](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
 
@@ -60,6 +49,16 @@ A dashboard brings together progress over time, supporting evidence and one prac
 **Next experiment:** At the end of your next at-risk account call, ask “Who owns the first recovery action, and when should we check back?” Look for an owner and date in the recap.
 
 **A different role · Software engineer.** In a fictional design review, a senior engineer recommends a staged rollout and explains its downside. The rubric can credit technical judgment from that discussion and assess operational follow-through separately when a later handoff identifies who will monitor rollback criteria.
+
+## What this plugin runs and connects to
+
+The plugin is one set of written instructions, [SKILL.md](personal-career-coach/SKILL.md). The plugin has no scripts, hooks, or servers, installs no packages, and has no connection of its own to Ondatrace or anyone else. The repository's one workflow file, `.github/workflows/publish-skill.yml`, runs on GitHub to build the download ZIP and never runs on your computer. Your assistant does the work with the tools you have connected and approved:
+
+- **Reads** the email, chat, meeting transcripts, and samples you choose, within the scope you approve.
+- **Searches the web** for public role descriptions and career frameworks. The instructions tell it to keep work excerpts, internal metrics, and names out of those searches.
+- **Writes** ratings and coaching notes to the one private dashboard you choose, and stores your coaching setup with it.
+- **Creates or updates a weekly scheduled task** if you approve Friday updates. You can pause it in your assistant.
+- **Sends you** a short private update after each scheduled review, at the destination you choose. It isn't written to message anyone else.
 
 ## Executive presence and privacy
 
